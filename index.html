@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Assessment Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="report-container">
+        <header class="report-header">
+            <h1>Speaking Assessment Report</h1>
+            <p>Student ID: <span id="student-id">Loading...</span></p>
+        </header>
+
+        <div class="content-grid">
+            
+            <div class="score-section">
+                <div class="overall-score-card">
+                    <h2>Overall Score</h2>
+                    <div class="score-circle">
+                        <span id="overall-score">0</span>
+                        <span class="total">/ 9</span>
+                    </div>
+                </div>
+
+                <div class="skills-container" id="skills-list">
+                    </div>
+            </div>
+
+            <div class="feedback-section">
+                <h2>Performance Analysis</h2>
+                <div id="feedback-content">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
